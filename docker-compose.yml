@@ -5,6 +5,8 @@ services:
   fastapi-app:
     build:
       context: .
+    env_file:
+      - .env    
     volumes:
       # Mount the local app directory to the /code/app directory in the container    
       - ./app:/code/app
